@@ -1,97 +1,5 @@
-=== ls -la ~ ===
-total 196
-drwxr-x--- 16 shivangi shivangi  4096 Nov 25 05:52 .
-drwxr-xr-x  3 root     root      4096 Oct  7 05:15 ..
--rw-------  1 shivangi shivangi 16840 Nov 26 08:43 .bash_history
--rw-r--r--  1 shivangi shivangi   220 Oct  7 05:15 .bash_logout
--rw-r--r--  1 shivangi shivangi  3771 Oct  7 05:15 .bashrc
-drwxr-x---  4 shivangi shivangi  4096 Oct  7 05:16 .cache
-drwxr-x---  4 shivangi shivangi  4096 Oct 23 07:42 .config
--rw-r--r--  1 shivangi shivangi 12288 Oct  9 08:18 .file.txt.swp
-drwxr-xr-x  6 shivangi shivangi  4096 Nov 20 18:02 .git
--rw-r--r--  1 shivangi shivangi    67 Nov 20 18:06 .gitconfig
-drwxr-xr-x  2 shivangi shivangi  4096 Oct  7 05:16 .landscape
--rw-------  1 shivangi shivangi    35 Nov 20 15:33 .lesshst
-drwx------  3 shivangi shivangi  4096 Oct  9 07:23 .local
--rw-r--r--  1 shivangi shivangi     0 Nov 27 07:27 .motd_shown
--rw-r--r--  1 shivangi shivangi   807 Oct  7 05:15 .profile
--rw-------  1 shivangi shivangi  1100 Oct  9 14:44 .viminfo
-drwxr-xr-x  2 shivangi shivangi  4096 Oct 26 05:44 2
-drwxr-xr-x  8 shivangi shivangi  4096 Nov 25 05:55 DeveloperPortfolio
-drwxr-xr-x  2 shivangi shivangi  4096 Oct  9 08:04 ai_ml
--rw-r--r--  1 shivangi shivangi    23 Oct  9 07:42 aiml df
--rw-r--r--  1 shivangi shivangi    46 Oct  9 07:49 aiml-a.save
--rw-r--r--  1 shivangi shivangi    59 Oct  9 08:10 aiml-a.txt
--rw-r--r--  1 shivangi shivangi    60 Oct  9 08:11 aiml-a.txt.save
--rw-r--r--  1 shivangi shivangi     0 Oct  9 07:32 aiml.a.txt
--rw-r--r--  1 shivangi shivangi   560 Oct 30 16:39 buggy_script.sh
-drwxr-xr-x  2 shivangi shivangi  4096 Oct 30 17:27 cse103_backups
-drwxr-xr-x  4 shivangi shivangi  4096 Nov 20 15:27 cse103_lab
--rw-r--r--  1 shivangi shivangi     0 Oct 30 10:19 data.csv
--rwxr-xr-x  1 shivangi shivangi   425 Oct 30 16:41 defensive_script.sh
--rw-r--r--  1 shivangi shivangi    78 Oct  9 08:16 file.txt
--rw-r--r--  1 shivangi shivangi     0 Oct  9 14:38 filo
--rwxr-xr-x  1 shivangi shivangi   528 Oct 30 16:40 fixed_script.sh
--rw-r--r--  1 shivangi shivangi    17 Oct 23 08:32 hii.sh
-drwxr-xr-x  2 700      shivangi  4096 Oct  9 08:19 lab2
--rw-r--r--  1 shivangi shivangi     0 Oct 23 08:25 myfile.txt
--rw-------  1 shivangi shivangi    17 Oct  9 07:58 nano.1042.save
--rw-------  1 shivangi shivangi     7 Oct  9 08:05 nano.1357.save
--rw-------  1 shivangi shivangi     1 Oct  9 07:25 nano.533.save
--rw-r--r--  1 shivangi shivangi   104 Oct  9 14:48 newFile
--rw-r--r--  1 shivangi shivangi   113 Oct  9 14:58 newFilee
--rw-r--r--  1 shivangi shivangi     0 Oct  9 07:37 newcomnined.txt
-drwxr-xr-x  2 shivangi shivangi  4096 Oct  9 14:50 newfolder1
--rw-r--r--  1 shivangi shivangi     0 Oct 30 10:19 photo.jpg
-drwxr-xr-x  2 shivangi shivangi  4096 Oct 26 05:44 project
-drwxr-xr-x  2 shivangi shivangi  4096 Oct 26 05:44 project1
--rw-r--r--  1 shivangi shivangi     0 Oct 30 10:19 script.py
--rwxr-xr-x  1 shivangi shivangi   525 Oct 30 10:18 script5_organizer.sh
--rw-r--r--  1 shivangi shivangi     0 Oct 30 10:19 song.mp3
--rw-r--r--  1 shivangi shivangi  1121 Oct  9 08:05 txt
--rw-r--r--  1 shivangi shivangi  5645 Nov 20 18:38 users.json
-
-=== ps aux | head -10 ===
-USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.1  0.3  24232 15412 ?        Ss   07:26   0:01 /sbin/init
-root           2  0.0  0.0   3820  2520 hvc0     Sl+  07:26   0:00 /init
-root           3  0.0  0.0   3680  2220 hvc0     S+   07:26   0:00 init-watcher
-root           8  0.0  0.0   3820  2296 hvc0     Sl+  07:26   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          51  0.0  0.5  50648 19844 ?        S<s  07:26   0:00 /usr/lib/systemd/systemd-journald
-systemd+      68  0.0  0.3  22432 14472 ?        Ss   07:26   0:00 /usr/lib/systemd/systemd-resolved
-root          93  0.0  0.3  34732 11932 ?        Ss   07:26   0:00 /usr/lib/systemd/systemd-udevd
-root         146  0.0  0.0   2888  2012 ?        Ss   07:26   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
-root         147  0.0  0.0   4472  3144 ?        Ss   07:26   0:00 /usr/sbin/cron -f -P
-
-=== df -h ===
-Filesystem      Size  Used Avail Use% Mounted on
-none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
-/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
-none            1.9G  4.0K  1.9G   1% /mnt/wsl
-drivers         260G  117G  144G  45% /usr/lib/wsl/drivers
-/dev/sdd       1007G  1.6G  955G   1% /
-none            1.9G   36K  1.9G   1% /mnt/wslg
-none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
-rootfs          1.9G  3.4M  1.9G   1% /init
-none            1.9G  512K  1.9G   1% /run
-none            1.9G     0  1.9G   0% /run/lock
-none            1.9G     0  1.9G   0% /run/shm
-none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
-none            1.9G   80K  1.9G   1% /mnt/wslg/doc
-C:\             260G  117G  144G  45% /mnt/c
-D:\             209G  101M  209G   1% /mnt/d
-tmpfs           1.9G     0  1.9G   0% /tmp
-none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
-none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
-none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
-tmpfs           384M   12K  384M   1% /run/user/1000
-
-=== free -h ===
-               total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       488Mi       3.2Gi       4.1Mi       229Mi       3.3Gi
-Swap:          1.0Gi          0B       1.0Gi
-total 212
-drwxr-x--- 18 shivangi shivangi  4096 Nov 28 09:05 .
+total 216
+drwxr-x--- 18 shivangi shivangi  4096 Nov 30 13:37 .
 drwxr-xr-x  3 root     root      4096 Oct  7 05:15 ..
 -rw-------  1 shivangi shivangi 26751 Nov 28 13:13 .bash_history
 -rw-r--r--  1 shivangi shivangi   220 Oct  7 05:15 .bash_logout
@@ -100,6 +8,7 @@ drwxr-x---  4 shivangi shivangi  4096 Oct  7 05:16 .cache
 drwxr-x---  4 shivangi shivangi  4096 Oct 23 07:42 .config
 -rw-r--r--  1 shivangi shivangi 12288 Oct  9 08:18 .file.txt.swp
 drwxr-xr-x  7 shivangi shivangi  4096 Nov 28 13:11 .git
+-rw-------  1 shivangi shivangi    74 Nov 30 13:37 .git-credentials
 -rw-r--r--  1 shivangi shivangi    67 Nov 20 18:06 .gitconfig
 drwxr-xr-x  2 shivangi shivangi  4096 Oct  7 05:16 .landscape
 -rw-------  1 shivangi shivangi    35 Nov 20 15:33 .lesshst
@@ -108,8 +17,8 @@ drwx------  3 shivangi shivangi  4096 Oct  9 07:23 .local
 -rw-r--r--  1 shivangi shivangi   807 Oct  7 05:15 .profile
 -rw-------  1 shivangi shivangi  1100 Oct  9 14:44 .viminfo
 drwxr-xr-x  2 shivangi shivangi  4096 Oct 26 05:44 2
-drwxr-xr-x  8 shivangi shivangi  4096 Nov 25 05:55 DeveloperPortfolio
-drwxr-xr-x  2 shivangi shivangi  4096 Nov 27 07:57 DeveloperPortfolio_Backups
+drwxr-xr-x  8 shivangi shivangi  4096 Nov 30 13:37 DeveloperPortfolio
+drwxr-xr-x  2 shivangi shivangi  4096 Nov 30 12:27 DeveloperPortfolio_Backups
 drwxr-xr-x  2 shivangi shivangi  4096 Oct  9 08:04 ai_ml
 -rw-r--r--  1 shivangi shivangi    23 Oct  9 07:42 aiml df
 -rw-r--r--  1 shivangi shivangi    46 Oct  9 07:49 aiml-a.save
@@ -144,13 +53,13 @@ drwxr-xr-x  2 shivangi shivangi  4096 Oct 26 05:44 project1
 -rw-r--r--  1 shivangi shivangi  1121 Oct  9 08:05 txt
 -rw-r--r--  1 shivangi shivangi  5645 Nov 20 18:38 users.json
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.0  0.3  24340 15496 ?        Ss   Nov29   0:31 /sbin/init
+root           1  0.0  0.3  24340 15516 ?        Ss   Nov29   0:33 /sbin/init
 root           2  0.0  0.0   3820  2520 hvc0     Sl+  Nov29   0:00 /init
 root           3  0.0  0.0   3680  2216 hvc0     S+   Nov29   0:00 init-watcher
-root           8  0.0  0.0   3820  2296 hvc0     Sl+  Nov29   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          51  0.0  0.6  58840 25380 ?        S<s  Nov29   0:20 /usr/lib/systemd/systemd-journald
-systemd+      86  0.0  0.3  22432 14476 ?        Ss   Nov29   0:02 /usr/lib/systemd/systemd-resolved
-root          94  0.1  0.3  34792 12004 ?        Ss   Nov29   1:06 /usr/lib/systemd/systemd-udevd
+root           8  0.0  0.0   4984  2864 hvc0     Sl+  Nov29   0:12 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          51  0.0  0.6  58840 25620 ?        S<s  Nov29   0:22 /usr/lib/systemd/systemd-journald
+systemd+      86  0.0  0.3  22432 14476 ?        Ss   Nov29   0:03 /usr/lib/systemd/systemd-resolved
+root          94  0.1  0.3  34792 12004 ?        Ss   Nov29   1:12 /usr/lib/systemd/systemd-udevd
 root         116  0.0  0.0   2888  2012 ?        Ss   Nov29   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
 root         117  0.0  0.0   4472  3116 ?        Ss   Nov29   0:01 /usr/sbin/cron -f -P
 Filesystem      Size  Used Avail Use% Mounted on
@@ -159,10 +68,10 @@ none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-stand
 none            1.9G  4.0K  1.9G   1% /mnt/wsl
 drivers         260G  127G  134G  49% /usr/lib/wsl/drivers
 /dev/sdd       1007G  1.6G  955G   1% /
-none            1.9G  164K  1.9G   1% /mnt/wslg
+none            1.9G  172K  1.9G   1% /mnt/wslg
 none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
 rootfs          1.9G  3.4M  1.9G   1% /init
-none            1.9G  516K  1.9G   1% /run
+none            1.9G  524K  1.9G   1% /run
 none            1.9G     0  1.9G   0% /run/lock
 none            1.9G     0  1.9G   0% /run/shm
 none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
@@ -175,5 +84,5 @@ none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
 tmpfs           384M   12K  384M   1% /run/user/1000
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       526Mi       3.2Gi       4.2Mi       187Mi       3.2Gi
+Mem:           3.7Gi       523Mi       3.2Gi       4.2Mi       194Mi       3.2Gi
 Swap:          1.0Gi          0B       1.0Gi
