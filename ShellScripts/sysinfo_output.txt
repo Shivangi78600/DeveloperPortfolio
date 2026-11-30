@@ -1,0 +1,21 @@
+==========================================
+Name: Shivangi Singh | Roll No: N/A
+Date: Mon Nov 30 12:26:00 UTC 2026
+==========================================
+
+--- CPU Information ---
+CPU(s):                                  8
+Model name:                              Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz
+NUMA node0 CPU(s):                       0-7
+
+--- Memory Usage ---
+total used free
+Mem: 3.7Gi 523Mi
+
+--- Top 3 Processes by CPU Usage ---
+    PID COMMAND         %CPU
+   5847 ps               400
+   5848 head             200
+   5841 sysinfo.sh      17.6
+
+Report generated successfully.
