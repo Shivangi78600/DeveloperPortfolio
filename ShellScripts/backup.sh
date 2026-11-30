@@ -1,26 +1,25 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Author: Shivangi Singh
 
 if [ -z "$1" ]; then
-    echo "Usage: ./backup.sh <folder>"
-    exit 1
+  echo "Usage: ./backup.sh <folder>"
+  exit 1
 fi
 
-SOURCE_FOLDER="$1"
-
-if [ ! -d "$SOURCE_FOLDER" ]; then
-    echo "Error: Folder '$SOURCE_FOLDER' does not exist."
-    exit 1
+if [ ! -d "$1" ]; then
+  echo "Error: Folder '$1' does not exist."
+  exit 1
 fi
 
 BACKUP_DIR="$HOME/DeveloperPortfolio_Backups"
 mkdir -p "$BACKUP_DIR"
 
-TIMESTAMP=$(date +"%Y-%m-%d_%H-%M-%S")
-BACKUP_FILE="$BACKUP_DIR/backup_${TIMESTAMP}.tar.gz"
+TIMESTAMP=$(date +%Y-%m-%d_%H-%M-%S)
+ARCHIVE_NAME="backup_${TIMESTAMP}.tar.gz"
+ARCHIVE_PATH="$BACKUP_DIR/$ARCHIVE_NAME"
 
-tar -czf "$BACKUP_FILE" -C "$(dirname "$SOURCE_FOLDER")" "$(basename "$SOURCE_FOLDER")"
+tar -czf "$ARCHIVE_PATH" -C "$(dirname "$1")" "$(basename "$1")"
+SIZE=$(du -h "$ARCHIVE_PATH" | awk '{print $1}')
 
-FILE_SIZE=$(du -h "$BACKUP_FILE" | cut -f1)
-echo "Backup created successfully: $BACKUP_FILE (Size: $FILE_SIZE)"
-echo "[$TIMESTAMP] SUCCESS: Created $BACKUP_FILE ($FILE_SIZE)" >> "$BACKUP_DIR/backup.log"
+echo "Backup created successfully: $ARCHIVE_PATH (Size: $SIZE)"
+echo "[$(date '+%Y-%m-%d %H:%M:%S')] SUCCESS: Created $ARCHIVE_NAME (Size: $SIZE) from $1" >> "$BACKUP_DIR/backup.log"
